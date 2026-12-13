@@ -10,7 +10,7 @@ temperature.
 There is no server, no build step, no framework and no API keys. The whole
 dashboard is one file: index.html. Open it in a browser and it runs.
 
-Current version: V31 (see the small version label at the bottom-right of the
+Current version: V32 (see the small version label at the bottom-right of the
 screen, the <title>, and the "dashboard-version" meta tag in the file).
 
 
@@ -131,8 +131,17 @@ The browser
        not reload itself.
 
   Option 2 - Fully Kiosk Browser (recommended)
-     - Install the Fire edition from fully-kiosk.com. Some kiosk features
-       need its paid PLUS licence; the basic version covers a lot of this.
+     - Download the ordinary Android APK from fully-kiosk.com in Silk (there
+       is no separate Fire edition). First allow Silk to install apps:
+       Settings > Security & Privacy > Apps from Unknown Sources > Silk.
+       When you turn on Kiosk Mode, read the dialog and enable Fully Kiosk in
+       Accessibility Settings; Fire OS needs this for the lock to hold.
+       Some kiosk features need its paid PLUS licence; the basic version
+       covers a lot of this.
+     - Amazon account: Fully Kiosk does not need one. The tablet's own first
+       setup may ask for one; some models offer Skip or Later. If yours
+       will not continue without an account, a separate Amazon account just
+       for the dashboard tablet keeps it off your main shopping account.
      - Useful settings (names may vary slightly by version):
          Web Content Settings   Start URL = your dashboard address
          Device Management      Keep Screen On = ON
@@ -149,7 +158,7 @@ Troubleshooting the tablet
   - Screen goes to sleep: check Stay Awake, and that the tablet is charging.
   - Page stuck or blank: reload the page, or set Fully Kiosk to reload on a
     schedule.
-  - A panel says "unavailable": check the SYSTEM STATUS panel, then your
+  - A panel says "unavailable": check the LIVE BRIEF bar at the bottom, then your
     Wi-Fi and any DNS filtering.
 
 
@@ -266,6 +275,12 @@ item below.
      smallest allowed scale.
      Layout:  landscape shows the four panes in a 2 x 2 grid; portrait stacks
      them in one column.
+     Scrolling:  if text does not fit (for example a larger font set in
+     Fully Kiosk, or many delays), the Tube, Theydon and road panes scroll
+     with a finger swipe. The pane title stays put, a fade at the bottom
+     edge shows there is more below, and each pane returns to the top
+     60 seconds after it was last touched (C.scrollResetMs, search for:
+     scrollResetMs ). The rain radar pane does not scroll.
      Not scaled: the text drawn on the rain radar map (range ring labels and
      credit line) keeps a fixed size.
 
