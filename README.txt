@@ -10,7 +10,7 @@ temperature.
 There is no server, no build step, no framework and no API keys. The whole
 dashboard is one file: index.html. Open it in a browser and it runs.
 
-Current version: V32 (see the small version label at the bottom-right of the
+Current version: V33 (see the small version label at the bottom-right of the
 screen, the <title>, and the "dashboard-version" meta tag in the file).
 
 
@@ -208,7 +208,7 @@ item below.
     "hammersmith-city", "jubilee", "metropolitan", "northern", "piccadilly",
     "victoria", "waterloo-city", "dlr", "london-overground".
     Two more things must match if you change the list:
-      - the order list in renderTfl() (search for:  elizabeth:0 ) which sets
+      - the order list in renderTfl() (search for:  central:0 ) which sets
         the display order; add each line id with a number
       - the colour for each line in the style section (search for:  --central ).
         Add a colour variable and a matching CSS class for each new line.
